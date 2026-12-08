@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">CasadoDEV — Data, AI and Software</title>
+  <desc id="desc">A dark navy technology-themed banner with cyan accents and an abstract connected data network.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#101c31"/>
+      <stop offset="100%" stop-color="#07111e"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8ba3c7" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <path d="M0 292 C220 250 360 340 560 285 S900 220 1200 276" fill="none" stroke="#38bdf8" stroke-opacity=".12" stroke-width="2"/>
+  <rect x="64" y="58" width="5" height="242" rx="2.5" fill="url(#accent)"/>
+  <text x="96" y="112" fill="#7dd3fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="5">CASADODEV</text>
+  <text x="94" y="190" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="-1.5">ADRIÁN CASADO</text>
+  <text x="97" y="238" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">DATA  /  AI  /  SOFTWARE  /  ENGINEERING</text>
+  <text x="98" y="283" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Building with code, data and engineering.</text>
+  <g fill="none" stroke="#38bdf8" stroke-opacity=".55" stroke-width="2">
+    <path d="M800 96 L914 142 L1035 88 L1112 168 L1010 252 L882 236 L800 96"/>
+    <path d="M914 142 L882 236 M1035 88 L1010 252 M914 142 L1112 168"/>
+    <path d="M800 96 L744 174 L882 236 M744 174 L914 142"/>
+  </g>
+  <g fill="#0b1220" stroke="#7dd3fc" stroke-width="3">
+    <circle cx="800" cy="96" r="8"/><circle cx="914" cy="142" r="10"/>
+    <circle cx="1035" cy="88" r="8"/><circle cx="1112" cy="168" r="9"/>
+    <circle cx="1010" cy="252" r="10"/><circle cx="882" cy="236" r="8"/>
+    <circle cx="744" cy="174" r="7"/>
+  </g>
+  <g fill="#38bdf8" opacity=".8">
+    <circle cx="914" cy="142" r="3"/><circle cx="1010" cy="252" r="3"/>
+  </g>
+  <text x="1092" y="318" fill="#64748b" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" text-anchor="end" letter-spacing="2">ENGINEERING MINDSET</text>
+</svg>
